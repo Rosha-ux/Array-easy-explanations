@@ -51,7 +51,7 @@ using namespace std;
 //     int start = 0, end = n - 1;
 
 //     while (start < end) {
-//         int temp = arr[start];  
+//         int temp = arr[start];      // We can swap by using the inbuilt type like swap(arr[start], arr[end])
 //         arr[start] = arr[end];
 //         arr[end] = temp;
 //         start++;                 
